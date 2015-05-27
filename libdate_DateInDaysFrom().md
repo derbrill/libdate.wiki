@@ -6,6 +6,7 @@ returns
     2015,2,24
 
 Or
+
     libdate_DateInDaysFrom(2015,1,2,-53)
 returns
 
