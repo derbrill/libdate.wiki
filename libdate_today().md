@@ -1,0 +1,1 @@
+Function **libdate_today()** returns the current day in a simple format (2015,05,27).
