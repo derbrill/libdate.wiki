@@ -9,3 +9,4 @@ Welcome to the libdate wiki!
 * [[libdate_DaysBetween()]]
 * [[libdate_DaysInMonth()]]
 * [[libdate_DaysOfCalendarWeekISO()]]
+* [[libdate_IsLeapYear()]]
