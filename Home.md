@@ -3,3 +3,4 @@ Welcome to the libdate wiki!
 
 * [[libDate_AbbrevFormat()]]
 * [[libDate_CalendarWeekISO()]]
+* [[libdate_DateInDaysFrom()]]
