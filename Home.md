@@ -6,3 +6,4 @@ Welcome to the libdate wiki!
 * [[libdate_DateInDaysFrom()]]
 * [[libdate_DayOfWeek()]]
 * [[libdate_DayOfYear()]]
+* [[libdate_DaysBetween()]]
