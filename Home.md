@@ -11,3 +11,4 @@ Welcome to the libdate wiki!
 * [[libdate_DaysOfCalendarWeekISO()]]
 * [[libdate_IsLeapYear()]]
 * [[libdate_ListLangs()]]
+* [[libdate_today()]]
