@@ -8,3 +8,4 @@ Welcome to the libdate wiki!
 * [[libdate_DayOfYear()]]
 * [[libdate_DaysBetween()]]
 * [[libdate_DaysInMonth()]]
+* [[libdate_DaysOfCalendarWeekISO()]]
