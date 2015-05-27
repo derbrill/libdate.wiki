@@ -1,0 +1,4 @@
+Welcome to the libdate wiki!
+## List of functions and messages
+
+[[libDate_AbbrevFormat]]
