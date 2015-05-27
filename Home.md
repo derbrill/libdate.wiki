@@ -5,3 +5,4 @@ Welcome to the libdate wiki!
 * [[libDate_CalendarWeekISO()]]
 * [[libdate_DateInDaysFrom()]]
 * [[libdate_DayOfWeek()]]
+* [[libdate_DayOfYear()]]
