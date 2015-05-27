@@ -10,4 +10,4 @@ Welcome to the libdate wiki!
 * [[libdate_DaysInMonth()]]
 * [[libdate_DaysOfCalendarWeekISO()]]
 * [[libdate_IsLeapYear()]]
-* [[libdate_ListLang()]]
+* [[libdate_ListLangs()]]
