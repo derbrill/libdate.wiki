@@ -1,4 +1,4 @@
-Function libdate_DateInDaysFrom() ris used to add or subtract day from a date. Example:
+Function **libdate_DateInDaysFrom()** is used to add or subtract day from a date. Example:
 
     libdate_DateInDaysFrom(2015,1,2,53)
 returns
